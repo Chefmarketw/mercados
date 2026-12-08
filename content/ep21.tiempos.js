@@ -1,0 +1,1 @@
+window.CURSO.tiempos=window.CURSO.tiempos||{},window.CURSO.tiempos.ep21=[0,30.08,71.9,142.85,198.4,249.72,286.75,339.9,381.15,444.98];
